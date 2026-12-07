@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
-    <title>素材参考库 v1.7.1 使用教程</title>
+    <title>素材参考库 v1.7.2 使用教程</title>
     <style>
       /* ============ 主题变量：方案一 鼠尾草绿 ============ */
       :root{
@@ -352,8 +352,8 @@
       <div class="hero-banner">
         <p class="hero-eyebrow">使 用 教 程</p>
         <h1 class="hero-title">素材参考库</h1>
-        <div><span class="ver-pill">当前版本 v1.7.1</span></div>
-        <p class="hero-sub">一个装在 Chrome 里的本地素材／链接参考资料库：图片、截图、Facebook／YouTube／Instagram 链接按分类收好，用九宫格画廊一眼看全。所有数据只存在你自己电脑的文件夹里，不上传任何服务器。</p>
+        <div><span class="ver-pill">当前版本 v1.7.2</span></div>
+        <p class="hero-sub">一个装在 Chrome 里的本地素材／链接参考资料库：图片、截图、Facebook／Instagram／推特／YouTube／Pinterest 链接按分类收好，链接可以一次批量粘贴多条，用九宫格画廊一眼看全。所有数据只存在你自己电脑的文件夹里，不上传任何服务器。</p>
         <div class="hero-rule" aria-hidden="true"></div>
         <div class="hero-meta">
           <span>共 <b>10</b> 章</span>
@@ -418,7 +418,7 @@
             </div>
             <div class="feat">
               <h4><span class="tag">链接</span>链接自动解析</h4>
-              <p>粘贴 Facebook、YouTube、Instagram 链接进来，插件自动抓回封面图和作者名，链接不再是一串看不懂的网址。</p>
+              <p>粘贴 Facebook、Instagram、推特（X）、YouTube、Pinterest 链接进来，插件自动抓回封面图和作者名，链接不再是一串看不懂的网址；一次可以批量粘贴多条（单次最多 100 条）。其他网站的链接第一次粘贴时先在插件弹窗里授权一次，授权后也能抓；大陆网站的链接不支持添加（规则见第 4 章）。</p>
             </div>
             <div class="feat">
               <h4><span class="tag">本地</span>本地硬盘直读直写</h4>
@@ -493,22 +493,24 @@
           <h3>3.2 添加素材：图片和链接都能加</h3>
           <ul>
             <li><strong>加图片</strong>：选中一个素材，在右侧详情面板下方点「上传图片并自动物理归档」，选好图片即可，图片文件会真正存进你的数据文件夹；也可以把复制好的图片直接<strong>粘贴</strong>进来添加。</li>
-            <li><strong>加链接</strong>：在详情面板的链接输入框里<strong>粘贴网址</strong>（Facebook、YouTube、Instagram 都可以），点「添加」。链接怎么自动变出封面和作者名，看第 4 章。</li>
+            <li><strong>加链接</strong>：在详情面板的链接输入框里<strong>粘贴网址</strong>，点「添加」。一次可以批量粘贴多条链接，插件会自动识别、逐条添加（单次最多 100 条，重复的自动跳过）。Facebook、Instagram、推特（X）、YouTube、Pinterest 直接支持；其他网站第一次粘贴时，插件会先弹自己的汇总弹窗让你授权，授权后才添加，不授权不添加、也不显示；大陆网站的链接不支持添加。批量粘贴和授权的细则看第 4 章。</li>
             <li><strong>改标题和标签</strong>：点详情面板下方的「编辑属性」，可以改标题、增删标签。标签建议写内容关键词（比如「甜品」「快手」），以后搜索和筛选全靠它。</li>
           </ul>
 
           <h3>3.3 封面是怎么来的</h3>
           <ul>
-            <li>素材有了图片之后，可以在详情面板的图片缩略图里把任意一张<strong>设为封面</strong>（封面图上会标「主核封面」），主页卡片显示的就是这张。</li>
-            <li>链接抓回来的封面图也能当封面。如果一个素材<strong>没有图片、只有一个视频链接</strong>，这个链接的封面会直接当作素材封面，不用你再手动补图（详见 4.3）。</li>
+            <li><strong>没设封面时默认第一条当封面</strong>：你不用特意去设，素材里的第一条（图片，或者链接抓回来的封面图）会自动成为封面，主页卡片不会空着。</li>
+            <li><strong>自己设的封面优先</strong>：在详情面板的图片缩略图里把任意一张<strong>设为封面</strong>（封面图上会标「主核封面」），主页卡片显示的就是这张，不会被默认规则顶掉。链接抓回来的封面图同样可以设为封面。</li>
+            <li><strong>删了自动沿用下一条</strong>：把当前当封面的那一条删掉后，封面会自动沿用下一条，不用你再手动补设（详见 4.3）。</li>
           </ul>
 
           <h3>3.4 排序</h3>
           <p>素材卡片可以<strong>拖拽调整顺序</strong>：按住一张卡片拖到想要的位置放开即可。也可以用素材区右上角的<strong>「排序方式」</strong>按钮整体换一种排法。分类栏里看到的数量、顺序都会即时更新。</p>
+          <p>排序方式里有<strong>「最近使用优先」</strong>：最近改动过的素材排在前面。这里的「使用」<strong>只认修改</strong>——给素材增删图片或链接、改标题标签这类增删改才算；<strong>单纯点开查看不算</strong>，不会把素材顶到前面。所以翻看过的素材顺序不动，真正动过手的素材才会靠前。</p>
 
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看主页分类栏截图">
-              <img src="assets/shot-2.jpg" alt="主页左侧分类栏：首页、五个分类目录各带数量、新建分类目录按钮、回收站入口" loading="lazy" />
+              <img src="assets/shot-1.jpg" alt="主页左侧分类栏：首页、五个分类目录各带数量、新建分类目录按钮、回收站入口" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 2｜左侧分类栏</span>：分类目录排在左侧，每个分类右边是数量，栏下方是「新建分类目录」按钮和回收站入口；素材区右上角的「排序方式」和卡片拖拽，都在这里调整顺序。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -525,32 +527,48 @@
             <li><strong>顶部封面</strong>：当前封面图，右下角有「图集全览」按钮，点它进画廊（第 5 章）。</li>
             <li><strong>标题与标签</strong>：封面下方是标题和标签胶囊，点「编辑属性」可以修改。</li>
             <li><strong>外部网址 &amp; 关联视频</strong>：这个素材绑定的全部链接，一行一条；右上角有「批量复制」。</li>
-            <li><strong>添加链接输入框</strong>：提示写着「粘贴视频或主页网址…」，粘贴后点「添加」。</li>
+            <li><strong>添加链接输入框</strong>：提示写着「粘贴视频或主页网址…」，粘贴后点「添加」。这里可以一次粘贴多条链接批量添加（见 4.2）。</li>
             <li><strong>图片缩略预览</strong>：这个素材的全部图片排成小格子，封面图带「主核封面」标记；旁边有「查看画廊」入口。</li>
             <li><strong>底部按钮</strong>：「编辑属性」改标题标签；「移至回收站」删除这个素材（删错了能恢复，见第 7 章）。</li>
           </ul>
 
-          <h3>4.2 添加链接：自动抓封面和作者名</h3>
+          <h3>4.2 添加链接：可批量粘贴，自动抓封面和作者名</h3>
           <ol class="steps">
-            <li>在原网站复制链接（Facebook 帖子／视频、YouTube 视频、Instagram 帖子都可以）。</li>
+            <li>在原网站复制链接（Facebook、Instagram、推特（X）、YouTube、Pinterest 这五个平台的帖子／视频链接都可以）。</li>
             <li>回到详情面板，把链接粘贴进输入框，点<strong>「添加」</strong>。</li>
             <li>插件会自动去抓这个链接的<strong>封面缩略图和作者名</strong>，链接行变成「小封面 + 作者名 + 网址」的样子，不再是一串裸网址。</li>
             <li>每行链接右边有三个小按钮：<strong>复制</strong>这条链接、<strong>打开</strong>原网页、<strong>删除</strong>这条链接。在链接上点右键也有复制／打开／删除菜单。</li>
           </ol>
-
-          <h3>4.3 封面与链接的两个小规则</h3>
+          <p><strong>批量粘贴：一次粘多条。</strong>不用一条一条加——把多条链接一次粘贴进详情的添加框，插件会自动识别出每一条并批量添加；在画廊里直接按 <code>Ctrl+V</code> 粘贴也一样（见 5.5）。批量粘贴的规则是：</p>
           <ul>
-            <li><strong>设为封面</strong>：图片缩略图和链接封面都可以设为这个素材的封面，主页卡片和详情顶部显示的都是它。</li>
-            <li><strong>只有一个视频链接时直接当封面</strong>：如果素材里还没加任何图片、只有一条视频链接，这条链接抓回来的封面会自动成为素材封面，卡片不会空着。</li>
+            <li><strong>单次最多 100 条</strong>：一次粘贴超过 100 条的，超出的部分不添加，并会弹出提示告诉你。剩下的分下一次再粘即可。</li>
+            <li><strong>重复的自动跳过</strong>：和已经添加过的链接重复的，会自动跳过，不会重复添加。</li>
+            <li><strong>其他网站链接先授权</strong>：批量里混有其他网站的链接时，第一次会先弹插件自己的汇总弹窗（列出域名和条数），授权后才添加；不授权的那些不添加、也不显示（见 4.4）。</li>
+            <li><strong>大陆网站链接不支持</strong>：大陆网站的链接不支持添加，会提示「不支持粘贴大陆的网址」（见 4.4）。</li>
+          </ul>
+
+          <h3>4.3 封面与链接的几个小规则</h3>
+          <ul>
+            <li><strong>没设封面，默认第一条当封面</strong>：没有自己设过封面时，素材里的第一条（图片，或者链接抓回来的封面图）自动当封面，卡片不会空着。</li>
+            <li><strong>自己设的封面优先</strong>：图片缩略图和链接封面都可以设为这个素材的封面，主页卡片和详情顶部显示的都是它，不会被默认的第一条顶掉。</li>
+            <li><strong>删了封面自动沿用下一条</strong>：把当前当封面的那一条删掉后，封面会自动沿用下一条，不用手动补设。</li>
+            <li><strong>封面没抓到会自动补抓</strong>：添加链接时如果封面没抓到，不用删掉重加——之后打开这个素材的详情或画廊时，插件会自动补抓，抓到后封面就补上了。</li>
             <li><strong>批量复制链接</strong>：点链接区右上角的「批量复制」，这个素材的全部链接会一次复制好，<strong>一行一个</strong>，粘贴到表格或文档里正好一行一条。</li>
           </ul>
           <div class="note">
             <p><b>注意：</b>主页素材卡片的封面<strong>没有播放按钮</strong>，封面就是一张图。播放按钮只出现在画廊里的视频链接卡片上（见第 5 章），这是有意这样分的，别把主页没按钮当成故障。</p>
           </div>
 
+          <h3>4.4 哪些网站能抓封面、哪些不能</h3>
+          <ul>
+            <li><strong>五个平台直接抓</strong>：Facebook、Instagram、推特（X）、YouTube、Pinterest 的链接粘贴进来就直接抓封面和作者名，不用额外操作。</li>
+            <li><strong>其他网站先授权一次</strong>：第一次粘贴其他网站的链接时，插件会先弹<strong>自己的汇总弹窗</strong>，把这次要添加的域名和每个域名有几条列清楚，你确认授权后，这些链接才会添加进来并抓封面和作者名；<strong>不授权就不添加、也不显示</strong>，列表里不会留下任何占位。授权过一次的网站，之后再粘贴它的链接就不用再问了。</li>
+            <li><strong>大陆网站不支持</strong>：大陆网站的链接不支持添加，粘贴后会直接提示「不支持粘贴大陆的网址」，不会去抓封面。</li>
+          </ul>
+
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看素材详情截图">
-              <img src="assets/shot-3.jpg" alt="素材详情面板：封面、标签、3 条带作者名和封面缩略图的链接、下方图片缩略预览条" loading="lazy" />
+              <img src="assets/shot-2.jpg" alt="素材详情面板：封面、标签、3 条带作者名和封面缩略图的链接、下方图片缩略预览条" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 3｜素材详情面板</span>：选中的是「小户型收纳改造」，右侧从上到下是封面、标签、3 条链接（YouTube 作者「极简生活家」、Facebook、Instagram 作者名都自动抓好了）、添加链接输入框和图片缩略预览条，带「主核封面」标记的那张就是封面。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -563,7 +581,7 @@
           <p class="lead">画廊是把一个素材的<strong>全部链接和全部图片排成网格一起看</strong>的地方。找参考、挑封面、对比同一个主题的几条视频，在这里一屏就能看完，不用逐条点开。</p>
 
           <h3>5.1 打开画廊</h3>
-          <p>两个入口：在详情面板点封面右下角的<strong>「图集全览」</strong>，或者点图片缩略预览旁边的<strong>「查看画廊」</strong>。画廊以弹窗形式打开，背景是模糊的主页，右上角会写清这个素材共有几张图、几条链接。</p>
+          <p>两个入口：在详情面板点封面右下角的<strong>「图集全览」</strong>，或者点图片缩略预览旁边的<strong>「查看画廊」</strong>。画廊以弹窗形式打开，背景是模糊的主页，右上角会写清这个素材共有几张图、几条链接。如果某条链接添加时封面没抓到，打开画廊（或详情）时插件会自动补抓，不用删掉重加。</p>
 
           <h3>5.2 排版三件套：列数、裁切比例、排序</h3>
           <ul>
@@ -588,6 +606,7 @@
             </table>
           </div>
           <p>再提醒一次：这个播放按钮<strong>只在画廊里有</strong>，主页卡片封面上没有（原因见 4.3 的说明）。</p>
+          <p>能出现在画廊里的链接范围和添加时一样（见 4.4）：五个平台的链接直接抓封面，其他网站授权后才添加、才抓封面，不授权的不添加也不显示；大陆网站的链接不支持添加、不会出现在画廊里。</p>
 
           <h3>5.4 在画廊里批量选、批量复制</h3>
           <ul>
@@ -596,9 +615,12 @@
             <li>工具栏还有「导出选中项」，把选中的内容导出留档；以及「思维导图」，把这个素材的内容整理成导图看。</li>
           </ul>
 
+          <h3>5.5 在画廊里直接粘贴链接</h3>
+          <p>画廊打开时不用回详情面板，直接按 <code>Ctrl+V</code> 就能把复制好的链接粘贴进来添加。<strong>一次可以批量粘贴多条</strong>，插件会自动识别、逐条添加，规则和详情添加框里一样（见 4.2）：单次最多 100 条，超出的不添加并提示；重复的自动跳过；其他网站的链接第一次粘贴先弹汇总弹窗授权，不授权不添加也不显示；大陆网站的链接不支持添加。</p>
+
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看画廊截图">
-              <img src="assets/shot-4.jpg" alt="画廊九宫格弹窗：链接卡片排在前面，YouTube 和 Facebook 卡片中间有小播放按钮，Instagram 卡片没有；图片排在后面；工具栏有列数、裁切比例和排序" loading="lazy" />
+              <img src="assets/shot-3.jpg" alt="画廊九宫格弹窗：链接卡片排在前面，YouTube 和 Facebook 卡片中间有小播放按钮，Instagram 卡片没有；图片排在后面；工具栏有列数、裁切比例和排序" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 4｜画廊九宫格</span>：「小户型收纳改造」共 8 张图、3 条链接。前面 3 张是链接卡片——YouTube、Facebook 卡片中间有小播放按钮，Instagram 卡片没有（封面自带）；后面是图片。顶部工具栏可调列数、裁切比例和排序。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -615,7 +637,7 @@
 
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看搜索高亮截图">
-              <img src="assets/shot-5.jpg" alt="搜索「甜品」后的主页：只剩 3 项命中素材，卡片上的「甜品」标签被高亮标出" loading="lazy" />
+              <img src="assets/shot-4.jpg" alt="搜索「甜品」后的主页：只剩 3 项命中素材，卡片上的「甜品」标签被高亮标出" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 5｜搜索命中高亮</span>：在顶部搜索框输入「甜品」，15 项素材只剩 3 项命中，命中的「甜品」标签被高亮标出——哪张卡因为什么被搜出来，一眼清楚。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -638,9 +660,12 @@
           <h3>6.4 批量删除</h3>
           <p>框选后点<strong>「批量删除」</strong>，选中的素材会一起进回收站。注意这只是移进回收站，不是彻底删掉，反悔了去回收站复原就行（第 7 章）。</p>
 
+          <h3>6.5 批量粘贴链接</h3>
+          <p>往一个素材里加链接也能批量：在详情的添加框里一次粘贴多条，或者在画廊里按 <code>Ctrl+V</code> 一次粘贴多条，插件会自动识别并批量添加。单次最多 100 条，超出的不添加并提示；重复的自动跳过。细则见 4.2 和 5.5。</p>
+
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看框选批量截图">
-              <img src="assets/shot-6.jpg" alt="主页框选批量：多张卡片被选中带高亮边框，底部出现批量栏，显示已选 4 项和合并、批量删除、取消选择按钮" loading="lazy" />
+              <img src="assets/shot-5.jpg" alt="主页框选批量：多张卡片被选中带高亮边框，底部出现批量栏，显示已选 4 项和合并、批量删除、取消选择按钮" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 6｜框选批量操作</span>：拖框选中了 4 张卡片（带高亮边框），底部批量栏显示「已选 4 项」，可以直接合并或批量删除。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -667,7 +692,7 @@
 
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看回收站截图">
-              <img src="assets/shot-7.jpg" alt="回收站：已删除的素材卡片带删除时间，顶部有本页批量全选、奇迹复原到原位、永久粉碎按钮" loading="lazy" />
+              <img src="assets/shot-6.jpg" alt="回收站：已删除的素材卡片带删除时间，顶部有本页批量全选、奇迹复原到原位、永久粉碎按钮" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 7｜回收站</span>：4 项已删除素材，每张卡写着删除时间；勾选后可批量「复原到原位」，或「永久粉碎」抹除物理文件。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -720,17 +745,17 @@
 
           <h3>9.2 版本与更新页</h3>
           <ul>
-            <li><strong>当前版本</strong>：页面顶部写着软件名和当前版本号，本教程对应的是 v1.7.1。</li>
+            <li><strong>当前版本</strong>：页面顶部写着软件名和当前版本号，本教程对应的是 v1.7.2。</li>
             <li><strong>更新日志</strong>：点「查看更新日志」，能看每个版本改了什么。</li>
             <li><strong>检查更新</strong>：点「检查更新」按钮，插件会去官网看有没有新版本。手动检查<strong>最快 10 秒才能点一次</strong>，连点会提示太频繁，等 10 秒再点即可；就算你不手动查，插件也会<strong>每 6 小时自动检查一次</strong>。</li>
-            <li><strong>历史版本下载</strong>：页面下方列着最近 3 个历史版本（v1.7.0、v1.6.0、v1.5.0），每个版本都能「查看日志」看它改了什么，也能直接「下载」。新版本用不惯想退回旧版时，就在这里下。</li>
+            <li><strong>使用教程</strong>：点「打开教程」，浏览器会直接跳到本教程网站，图文教程点开就能看，也能下载 PDF 版离线看。</li>
           </ul>
 
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看版本与更新页截图">
-              <img src="assets/shot-8.jpg" alt="设置里的版本与更新页：当前版本 v1.7.1、更新日志、检查更新按钮，以及可下载的历史版本 v1.7.0、v1.6.0、v1.5.0" loading="lazy" />
+              <img src="assets/shot-7.jpg" alt="设置里的版本与更新页：当前版本 v1.7.2，下面有更新日志、检查更新、使用教程三行" loading="lazy" />
             </button>
-            <figcaption><span class="fno">图 8｜设置 · 版本与更新</span>：左边是设置五个分页；右边能看当前版本、查更新日志、手动检查更新，下方是可下载的历史版本列表。<span class="zoom-hint">（点击图片放大）</span></figcaption>
+            <figcaption><span class="fno">图 8｜设置 · 版本与更新</span>：左边是设置五个分页；右边能看当前版本（v1.7.2）、查更新日志、手动检查更新，还有一行「使用教程」，点「打开教程」直接跳到本教程网站。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
 
           <h3>9.3 发现新版本时：更新提醒弹窗</h3>
@@ -744,7 +769,7 @@
 
           <figure class="shot">
             <button type="button" data-zoom aria-label="放大查看更新提醒弹窗截图">
-              <img src="assets/shot-9.jpg" alt="更新提醒弹窗：当前版本与最新版本的对比，更新内容按新增、优化、修复分组列出，底部有暂时忽略、稍后再说、立即下载新版本按钮" loading="lazy" />
+              <img src="assets/shot-8.jpg" alt="更新提醒弹窗：当前版本与最新版本的对比，更新内容按新增、优化、修复分组列出，底部有暂时忽略、稍后再说、立即下载新版本按钮" loading="lazy" />
             </button>
             <figcaption><span class="fno">图 9｜更新提醒弹窗</span>：发现新版本时弹出，先看版本对比和按新增／优化／修复分组的更新说明，再决定下载、稍后或忽略此版本。图中版本号仅为界面示意。<span class="zoom-hint">（点击图片放大）</span></figcaption>
           </figure>
@@ -773,7 +798,23 @@
               <tbody>
                 <tr>
                   <td class="q">粘贴链接后没有封面，或者没抓到作者名</td>
-                  <td>先确认链接粘贴完整、在原网站能正常打开。个别链接对方网站不给抓取时就会缺封面，可以先自己上传一张图片设为封面顶上（见 3.3），不影响链接本身的使用；也可以把这条链接删掉重新添加一次。</td>
+                  <td>先看这条链接属于哪种情况（规则见 4.4）：Facebook、Instagram、推特（X）、YouTube、Pinterest 五个平台是直接抓封面和作者名的；其他网站第一次粘贴时插件会先弹汇总弹窗，授权后才添加并抓取，不授权就不添加、也不显示；大陆网站的链接不支持添加。如果链接已经添加进来、只是封面没抓到，不用删掉重加——打开这个素材的详情或画廊时插件会自动补抓。再确认链接粘贴完整、在原网站能正常打开。个别链接对方网站不给抓取时也会缺封面，可以先自己上传一张图片设为封面顶上（见 3.3），不影响链接本身的使用。</td>
+                </tr>
+                <tr>
+                  <td class="q">一次能粘贴多少条链接？重复了怎么办</td>
+                  <td>详情的添加框和画廊里按 <code>Ctrl+V</code> 都支持一次批量粘贴多条，插件会自动识别、逐条添加。<strong>单次最多 100 条</strong>，超出的部分不添加，并会弹出提示，剩下的分下一次再粘；和已经添加过的链接重复的会自动跳过，不会重复添加。细则见 4.2。</td>
+                </tr>
+                <tr>
+                  <td class="q">粘贴其他网站链接时弹出的授权弹窗是什么？不授权会怎样</td>
+                  <td>这是插件自己的汇总弹窗：第一次粘贴其他网站的链接时，它会把这次要添加的域名和每个域名有几条列清楚，你确认授权后这些链接才添加进来。点了不授权，这些链接就<strong>不添加、也不显示</strong>，列表里不会留占位；想加的话重新粘贴一次、这次授权即可。授权过一次的网站之后再粘贴不用再问，见 4.4。</td>
+                </tr>
+                <tr>
+                  <td class="q">粘贴链接时提示「不支持粘贴大陆的网址」</td>
+                  <td>大陆网站的链接不支持添加，贴上去会被直接拦下，不会抓封面。想收藏这类内容，可以先把图片保存下来，用上传图片的方式加进素材（见 3.2）。</td>
+                </tr>
+                <tr>
+                  <td class="q">为什么点开看过的素材没排到前面</td>
+                  <td>排序选「最近使用优先」时，「使用」只认修改：增删图片或链接、改标题标签这类增删改才算，单纯点开查看不算，所以只看过的素材顺序不动，真正改动过的才会靠前，见 3.4。</td>
                 </tr>
                 <tr>
                   <td class="q">首次使用或更新后，浏览器弹出文件夹权限提示</td>
@@ -807,7 +848,7 @@
       </main>
     </div>
 
-    <p class="footer-note">素材参考库 v1.7.1 官方使用教程 · 全 10 章<br />截图为软件真实界面（示例数据），点击任意截图可放大查看。</p>
+    <p class="footer-note">素材参考库 v1.7.2 官方使用教程 · 全 10 章<br />截图为软件真实界面（示例数据），点击任意截图可放大查看。</p>
 
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="截图放大查看">
       <button class="close" id="lightboxClose" type="button" aria-label="关闭">×</button>
